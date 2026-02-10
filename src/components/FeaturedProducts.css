@@ -1,0 +1,23 @@
+.banner-box {
+  background: white;
+  border-radius: 15px;
+   transition: transform .05s ease;
+
+}
+
+.nav-link {
+  color: #282727 ;
+}
+ .nav-link:hover ,
+  .nav-link.show {
+color: orange;
+}
+
+.featured-box .left-img img {
+    width: 600px;
+    height: 300px;
+}
+
+.banner-box img:hover{
+   transform: scale(1.08);
+}

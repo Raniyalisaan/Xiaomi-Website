@@ -1,0 +1,31 @@
+.footer {
+  padding:10px 0 20px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  
+}
+
+.footer ul li {
+   color: rgb(179, 173, 173);
+  margin-bottom: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.footer-input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 2px solid  rgb(24, 22, 22) ;
+  margin-top: 10px;
+  background-color: rgb(53, 50, 50);
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 16px;
+  color: #888;
+}
